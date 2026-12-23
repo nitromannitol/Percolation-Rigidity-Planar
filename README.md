@@ -5,9 +5,9 @@
 
 A formalization in Lean 4 with Mathlib. Author: Ahmed Bou-Rabee.
 
-Problem 1.7 of Bou-Rabee, Cooperman and Dario [BCD] asks to show that a harmonic function on the infinite percolation
-cluster is constant if it stays bounded on a set of positive density. **Only dimension two is treated here, and in
-dimension two the printed statement is false.**
+Problem 1.7 of Bou-Rabee, Cooperman and Dario [BCD] asks to show that, almost surely, a harmonic function on the
+infinite percolation cluster is constant if it stays bounded on a set of positive density. **Only dimension two is
+treated here, and in dimension two the printed statement is false.**
 
 ## Setting
 
